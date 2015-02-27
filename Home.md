@@ -15,7 +15,7 @@ Find your `config.yml` file in the plugin folder. After the line `random: `, you
 
 | Permission Node | Description | No-perms Defaults |
 | --------------- | ----------- | ----------------- |
-| iannounce.recieve | Lets you see the messages | All Players | 
+| `iannounce.recieve` | Lets you see the messages | All Players | 
 
 ## Todo:
 * Support colors
