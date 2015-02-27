@@ -11,5 +11,11 @@ Find your `config.yml` file in the plugin folder. Then, change the number after 
 ### Changing whether messages are displayed in random order
 Find your `config.yml` file in the plugin folder. After the line `random: `, you should see either `true` or `false`. True means random order, false means ordered. Change it accordingly.
 
+## Permissions
+
+| Permission Node | Description | No-perms Defaults |
+| --------------- | ----------- | ----------------- |
+| iannounce.recieve | Lets you see the messages | All Players | 
+
 ## Todo:
 * Support colors
